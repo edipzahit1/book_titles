@@ -1,0 +1,10 @@
+- Introduction to The Design and Analysis of Algorithms Second Edition by Anany Levitin
+- Algorithm Design by Jon Kleinberg/Eva Tardos
+- Applied Network Security Monitoring, Collection, Detection and Analysis by Chris Sanders/Jason Smith
+- Introduction to the Theory of Computation Third Edition by Michael Sipser
+- Computer Networks Sixth Edition by Tanenbaum/Feamster/Wetherall 
+- Absolute 6th edition C++ by Walter Savitch
+- DATA STRUCTURES Abstraction and Design Using Java THIRD EDITION Elliot B. Koffman/Paul A.T. Wolfgang
+- HANDBOOK OF DISCRETE AND COMBINATORIAL MATHEMATIC by KENNETH H. ROSEN
+- Networking for dummies 12th Edition by Doug Lowe
+- Probability & Statistics for Engineers & Scientists Ronald E. Walpole
